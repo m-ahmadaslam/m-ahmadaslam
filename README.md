@@ -23,7 +23,7 @@
 - 💡 Architected and rolled out a self-hosted enterprise AI platform for **50+ staff at SAR 0 licensing cost**, complete with JWT/RBAC security, company-level tenant isolation, and idempotent **Odoo ERP** + Outlook/Gmail automation.
 - 🤖 **Frontier LLM Engineering @ Turing** — led a 5-engineer evaluation team, built Dockerized SaaS tool-use environments (Slack/Jira) for agentic benchmarks, and maintained a **5.0/5.0 quality rating** across RLHF, SFT, and adversarial red-teaming.
 - 🏆 Engineered **Listen**, a sub-200ms real-time Sign Language recognition system (**98.16% accuracy**), awarded **Gold (Highest Tier)** by independent AI judges under the Guinness World Records–setting **Kanz AI** initiative.
-- 🌐 Explore interactive 3D architecture breakdowns and full case studies on my **[Portfolio Website ↗](https://portfolio-website-orpin-six-88.vercel.app/)**.
+- ☁️ **Google Cloud Certified Generative AI Leader** & alumnus of the **McKinsey Forward** and **Aspire Leaders** programs — explore full case studies on my **[Portfolio Website ↗](https://portfolio-website-orpin-six-88.vercel.app/)**.
 
 ---
 
@@ -89,6 +89,7 @@
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![CI/CD](https://img.shields.io/badge/CI%2FCD_Pipelines-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 ![Railway](https://img.shields.io/badge/Railway-0B0D0E?style=flat-square&logo=railway&logoColor=white)
@@ -106,4 +107,80 @@
 
 ### **Software Engineer — AI/ML Task Creation & Evaluation (Contract)** — Turing
 `Dec 2025 – Present` &nbsp;|&nbsp; `United States (Remote)`
-- **Agentic Environment Engineering:** Built Python backend connectors replicating enterprise SaaS tools (**Slack, Jira**) validated via **Dockerized test suites** and authored long-horizon agentic tasks for a frontier AI
+- **Agentic Environment Engineering:** Built Python backend connectors replicating enterprise SaaS tools (**Slack, Jira**) validated via **Dockerized test suites** and authored long-horizon agentic tasks for a frontier AI lab.
+- **Team Leadership & RLHF/SFT:** Led and mentored a **5-person AI engineering team** on rubric calibration and side-by-side (SxS) evaluations; drove frontier LLM alignment via **RLHF, SFT, and adversarial red-teaming** while maintaining a perfect **5/5 quality score**.
+
+### **Associate Software Engineer** — Wamo Labs
+`Jan 2025 – Dec 2025` &nbsp;|&nbsp; `Lahore, Pakistan`
+- **High-Availability Systems:** Shipped full-stack features across **MERN** and **FastAPI/Django** production codebases maintaining **99.9% uptime** via automated CI/CD pipelines.
+- **API & Cloud AI Integration:** Engineered **50+ RESTful APIs** secured with JWT and RBAC; integrated **Azure OpenAI, AWS AI, and Vertex AI** for low-latency production inference.
+
+### **Full-Stack & Machine Learning Intern** — Alfanar Projects
+`Jun 2024 – Oct 2024` &nbsp;|&nbsp; `Saudi Arabia (Remote)`
+- **AI Financial Intelligence:** Architected a containerized **Next.js + FastAPI** financial modeling platform parsing an **85,569-field Excel model** into automated timelines, backed by **Celery/Redis/RabbitMQ** workers and a **Qwen2.5-7B-Instruct** AI analyst generating investment narratives.
+- **Clinical Decision Support ML:** Built a 6-page **Streamlit** ensemble ML platform (**Random Forest, XGBoost, CatBoost** with SMOTE) on enterprise clinical data to flag antibiotic-prescription mismatches at **95%+ accuracy**.
+
+---
+
+## 🚀 Flagship Systems & Ventures
+*Built to be used, not demoed — dive deeper into full case studies on my **[Interactive Portfolio ↗](https://portfolio-website-orpin-six-88.vercel.app/)**.*
+
+| System / Venture | Architecture & Impact | Core Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **Listen — Real-Time Sign Language AI** *(Kanz AI Gold)* | Streams live Flutter camera frames over WebSockets to a FastAPI inference engine running a **Conv1D + BiLSTM + Attention** TFLite pipeline with EMA smoothing & FSM commit logic. Achieved **98.16% top-1 accuracy** across 64 PSL classes at **sub-200ms latency**. | Python · TensorFlow · TFLite · FastAPI · MediaPipe · Flutter · Neon PostgreSQL | [Code](https://github.com/ahsanFS1/Listen) · [Kanz AI](https://try.ka.nz/ai/muhammadaslam) · [Case Study](https://portfolio-website-orpin-six-88.vercel.app/) |
+| **Zero Limit Apparel** *(Founder)* | Founded and engineered a live direct-to-consumer e-commerce platform serving real customers with catalog management, cart/checkout, Meta Pixel conversion tracking, **40% faster load times**, and a **90+ Lighthouse score**. | Next.js · TypeScript · Node.js · MongoDB · Vercel CI/CD | [Live Store](https://zero-limit.vercel.app/) |
+| **Clinical Antibiotic Classifier** | Ensemble ML clinical decision-support platform classifying 25+ bacterial organisms across 16+ antibiotic classes on SMOTE-balanced data, auto-selecting top models by F1 score. | Python · XGBoost · CatBoost · Scikit-learn · Streamlit | [Code](https://github.com/m-ahmadaslam/Health-Care-Classifier-) · [Case Study](https://portfolio-website-orpin-six-88.vercel.app/) |
+| **Enterprise Ticket Management System** | Microservices-oriented multi-role workflow platform (users, agents, admins) featuring **10+ RESTful APIs**, layered controller/middleware architecture, JWT auth, and RBAC. | Next.js · Node.js · Express.js · PostgreSQL · Sequelize ORM | [Code](https://github.com/m-ahmadaslam/Ticket-Management-System) |
+| **MarketCraft — Digital Agency Platform** | Production marketing-agency platform with a MongoDB lead funnel, interactive marketing-score quiz, **40% faster initial load**, and **90+ Lighthouse performance**. | Next.js · React · TypeScript · MongoDB · Tailwind CSS | [Live App](https://marketcraft-git-master-muhammad-ahmad-aslams-projects.vercel.app/) · [Case Study](https://portfolio-website-orpin-six-88.vercel.app/) |
+
+---
+
+## 🎓 Education
+
+- **Bachelor of Science in Computer Science** — *Bahria University, Lahore* (`Sep 2021 – May 2025`)
+
+---
+
+## 🏆 Certifications & Fellowships
+
+| Certification / Program | Issuing Organization | Year |
+| :--- | :--- | :--- |
+| 🥇 **Kanz AI Hackathon (Gold Rating)** | Kanz AI / LAU ACE *(Guinness World Records Initiative)* | 2026 |
+| ☁️ **Generative AI Leader Certification** | Google Cloud | 2026 |
+| 🌍 **Aspire Leaders Program** | Aspire Institute *(Founded at Harvard)* | 2026 |
+| 📈 **McKinsey Forward Program** | McKinsey.org | 2026 |
+| 🤖 **Oracle Agentic AI Foundations** | Oracle | 2026 |
+| 🏗️ **AWS Architecture Job Simulation** | Forage | 2025 |
+| 🧠 **Machine Learning with Python** | IBM | 2025 |
+| 🗣️ **Speak English Professionally: In Person, Online & On the Phone** | Georgia Institute of Technology | 2025 |
+| 💻 **Full-Stack Web Development** | DevTown | 2024 |
+
+---
+
+## 📊 GitHub Telemetry
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=m-ahmadaslam&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=m-ahmadaslam&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+
+<br/>
+
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=m-ahmadaslam&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+</div>
+
+---
+
+<div align="center">
+
+### 🤝 Have Something Worth Building?
+
+Open to **AI engineering**, **agentic systems**, and **full-stack architecture** opportunities in Riyadh and globally.
+
+[![Live Portfolio](https://img.shields.io/badge/🌐_Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-website-orpin-six-88.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-ahmad-aslam-84635b266/)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:muhammad.ahmadaslam2003@gmail.com)
+[![Kanz AI](https://img.shields.io/badge/Kanz_AI_Gold-D4AF37?style=for-the-badge&logo=sparkles&logoColor=black)](https://try.ka.nz/ai/muhammadaslam)
+
+</div>
